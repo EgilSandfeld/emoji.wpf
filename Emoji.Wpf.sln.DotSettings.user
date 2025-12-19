@@ -1,0 +1,6 @@
+﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:Boolean x:Key="/Default/UnloadedProject/UnloadedProjects/=00f1dbb1_002D6bf8_002D43de_002Daa15_002D57a043e34f45_0023Tests/@EntryIndexedValue">True</s:Boolean>
+	<s:Boolean x:Key="/Default/UnloadedProject/UnloadedProjects/=4c358318_002Dff04_002D4ff7_002D9f5c_002D18165927a7e2_0023Demo/@EntryIndexedValue">True</s:Boolean>
+	<s:Boolean x:Key="/Default/UnloadedProject/UnloadedProjects/=a1ad34bf_002Da47b_002D42d2_002Db9db_002Ddf382b1d8f0c_0023Tiny/@EntryIndexedValue">True</s:Boolean>
+	<s:Boolean x:Key="/Default/UnloadedProject/UnloadedProjects/=7f68102e_002D00a3_002D4e83_002D8da8_002D0f9cf736ed2c_0023FontViewer/@EntryIndexedValue">True</s:Boolean>
+	<s:Boolean x:Key="/Default/UnloadedProject/UnloadedProjects/=5ed625a2_002Da769_002D4fb0_002D8e35_002D4b836cda843d_0023LoremIpsum/@EntryIndexedValue">True</s:Boolean></wpf:ResourceDictionary>
